@@ -1,0 +1,32 @@
+{
+  "name": "FileBot",
+  "package": "xyz.mxue.filebot",
+  "description": "FileBot 是重命名和整理电影、电视节目和动漫的终极工具。根据在线数据库匹配和重命名媒体文件、下载插图和封面图片、获取字幕、写入元数据等，只需几秒钟即可完成。它很聪明，而且很管用。",
+  "homepage": "https://github.com/jlesage/docker-filebot",
+  "author": "Jocelyn Le Sage",
+  "app_features": [],
+  "subdomain": "filebot",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "filebot_5800_5800": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_jlesage_filebot": {
+    "originalImage": "jlesage/filebot",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/jlesage/filebot:d3a232bba979482e",
+    "timestamp": "2025-03-27T00:45:00.398Z"
+  },
+  "filebot_volume_/config_action": "emptyDir",
+  "filebot_volume_/config_location": "app_data",
+  "filebot_volume_/storage_action": "emptyDir",
+  "filebot_volume_/storage_location": "app_data"
+}

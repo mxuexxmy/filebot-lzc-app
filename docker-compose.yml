@@ -1,0 +1,8 @@
+services:
+  filebot:
+    image: jlesage/filebot
+    ports:
+      - "5800:5800"
+    volumes:
+      - "/docker/appdata/filebot:/config:rw"
+      - "/home/user:/storage:rw"

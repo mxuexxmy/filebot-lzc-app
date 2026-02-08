@@ -1,0 +1,23 @@
+lzc-sdk-version: "0.1"
+name: FileBot
+package: xyz.mxue.filebot
+version: 0.0.1
+description: FileBot
+  是重命名和整理电影、电视节目和动漫的终极工具。根据在线数据库匹配和重命名媒体文件、下载插图和封面图片、获取字幕、写入元数据等，只需几秒钟即可完成。它很聪明，而且很管用。
+homepage: https://github.com/jlesage/docker-filebot
+author: Jocelyn Le Sage
+application:
+  subdomain: filebot
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://filebot.xyz.mxue.filebot.lzcapp:5800/
+services:
+  filebot:
+    image: registry.lazycat.cloud/mxuexxmy/jlesage/filebot:d3a232bba979482e
+    binds:
+      - /lzcapp/var/config:/config
+      - /lzcapp/var/storage:/storage
